@@ -8,13 +8,14 @@
         {
             "name": "PlatformIO",
             "includePath": [
-                "/home/juanbecerra/P10_ShotClock/include",
-                "/home/juanbecerra/P10_ShotClock/src",
+                "/home/juanbecerra/embedded-platformio-projects/arduino-basic-blink/include",
+                "/home/juanbecerra/embedded-platformio-projects/arduino-basic-blink/src",
+                "/home/juanbecerra/embedded-platformio-projects/arduino-basic-blink/.pio/libdeps/uno/DMD2",
+                "/home/juanbecerra/.platformio/packages/framework-arduino-avr/libraries/SPI/src",
                 "/home/juanbecerra/.platformio/packages/framework-arduino-avr/cores/arduino",
                 "/home/juanbecerra/.platformio/packages/framework-arduino-avr/variants/standard",
                 "/home/juanbecerra/.platformio/packages/framework-arduino-avr/libraries/EEPROM/src",
                 "/home/juanbecerra/.platformio/packages/framework-arduino-avr/libraries/HID/src",
-                "/home/juanbecerra/.platformio/packages/framework-arduino-avr/libraries/SPI/src",
                 "/home/juanbecerra/.platformio/packages/framework-arduino-avr/libraries/SoftwareSerial/src",
                 "/home/juanbecerra/.platformio/packages/framework-arduino-avr/libraries/Wire/src",
                 ""
@@ -22,13 +23,14 @@
             "browse": {
                 "limitSymbolsToIncludedHeaders": true,
                 "path": [
-                    "/home/juanbecerra/P10_ShotClock/include",
-                    "/home/juanbecerra/P10_ShotClock/src",
+                    "/home/juanbecerra/embedded-platformio-projects/arduino-basic-blink/include",
+                    "/home/juanbecerra/embedded-platformio-projects/arduino-basic-blink/src",
+                    "/home/juanbecerra/embedded-platformio-projects/arduino-basic-blink/.pio/libdeps/uno/DMD2",
+                    "/home/juanbecerra/.platformio/packages/framework-arduino-avr/libraries/SPI/src",
                     "/home/juanbecerra/.platformio/packages/framework-arduino-avr/cores/arduino",
                     "/home/juanbecerra/.platformio/packages/framework-arduino-avr/variants/standard",
                     "/home/juanbecerra/.platformio/packages/framework-arduino-avr/libraries/EEPROM/src",
                     "/home/juanbecerra/.platformio/packages/framework-arduino-avr/libraries/HID/src",
-                    "/home/juanbecerra/.platformio/packages/framework-arduino-avr/libraries/SPI/src",
                     "/home/juanbecerra/.platformio/packages/framework-arduino-avr/libraries/SoftwareSerial/src",
                     "/home/juanbecerra/.platformio/packages/framework-arduino-avr/libraries/Wire/src",
                     ""
